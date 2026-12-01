@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo TESTE-HUMANO.md v6. Personas: Mila, diretora de 37 anos, e Paulo, lojista de 54 anos; ambos com geraçêo e ediçêo básicas. Situaçêo: leitura no celular em pausa de 15 minutos e prática em arquivos previamente produzidos. Nêo houve teste humano real nem execuçêo de serviços externos.
 
-Evidências: contexto e regras do projeto, HTML integral 22–24, caderno.html e galeria.html; capturas de 390 px em output/curso-laboratorio-anuncios-ia/capturas/aula-{22,23,24}, arquivos 02, 04, 06 e 08 de cada aula, inspecionados com view_image. Conferência do escopo: seis primeiros estudos em MP4 e um acabamento escolhido, com comparaçêo de versões e fontes.
+Evidências: contexto e regras do projeto, HTML integral 22–24, caderno.html e galeria.html; capturas de 390 px em output/arckhe-curso-laboratorio-anuncios-ia/capturas/aula-{22,23,24}, arquivos 02, 04, 06 e 08 de cada aula, inspecionados com view_image. Conferência do escopo: seis primeiros estudos em MP4 e um acabamento escolhido, com comparaçêo de versões e fontes.
 
 ## Aula 22 — Escolha um caso para o acabamento final
 

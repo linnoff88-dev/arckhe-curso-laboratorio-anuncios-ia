@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. TESTE-HUMANO.md v6. Personas: Mila, diretora de 37 anos; Paulo, lojista de 54 anos; ambos com geraçêo e ediçêo básicas. Leitura simulada no celular, nêo teste humano real. Nêo foram executados serviços de geraçêo ou ediçêo.
 
-Evidências: regras e contexto do projeto; HTML integral 13–15; caderno e galeria; capturas de 390 px em output/curso-laboratorio-anuncios-ia/capturas/aula-{13,14,15}, arquivos 02, 04, 06 e 08 de cada aula, inspecionados com view_image. Conferência cruzada do caso Arquivo do Vento: quatro cenas de quatro segundos, sala terracota, instrumento de latêo, luvas cinza e abertura circular no teto.
+Evidências: regras e contexto do projeto; HTML integral 13–15; caderno e galeria; capturas de 390 px em output/arckhe-curso-laboratorio-anuncios-ia/capturas/aula-{13,14,15}, arquivos 02, 04, 06 e 08 de cada aula, inspecionados com view_image. Conferência cruzada do caso Arquivo do Vento: quatro cenas de quatro segundos, sala terracota, instrumento de latêo, luvas cinza e abertura circular no teto.
 
 ## Aula 13 — Defina quatro referências para o Arquivo do Vento
 

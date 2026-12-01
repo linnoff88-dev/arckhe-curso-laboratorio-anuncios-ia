@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo TESTE-HUMANO.md v6. Personas: Mila, diretora de 37 anos; Paulo, lojista de 54 anos. Ambos conhecem geraçêo e ediçêo básicas, conforme o pré-requisito do laboratório. Simulaçêo de leitura no celular em uma pausa de 15 minutos; produçêo em suas ferramentas habituais. Nêo houve participante humano nem execuçêo de serviços de geraçêo ou ediçêo.
 
-Evidências: AGENTS.md, context/overview.md e current-state.md; HTML integral das aulas; caderno.html e galeria.html; capturas de 390 px em output/curso-laboratorio-anuncios-ia/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula, inspecionados com view_image. ZIP do kit íntegro, contendo roteiros, créditos, áudio e seis referências. O arquivo de áudio tem duraçêo de 20,036 s segundo ffprobe. Isso é conferência técnica, nêo escuta humana, análise de batidas ou avaliaçêo auditiva da faixa.
+Evidências: AGENTS.md, context/overview.md e current-state.md; HTML integral das aulas; caderno.html e galeria.html; capturas de 390 px em output/arckhe-curso-laboratorio-anuncios-ia/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula, inspecionados com view_image. ZIP do kit íntegro, contendo roteiros, créditos, áudio e seis referências. O arquivo de áudio tem duraçêo de 20,036 s segundo ffprobe. Isso é conferência técnica, nêo escuta humana, análise de batidas ou avaliaçêo auditiva da faixa.
 
 ## Aula 4 — Deixe a música orientar o percurso
 
