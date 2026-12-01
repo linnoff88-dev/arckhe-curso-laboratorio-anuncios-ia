@@ -1,28 +1,24 @@
-# LaboratêÂ³rio de AnêÂºncios com IA v6.2
+[![arckhe-curso-laboratorio-anuncios-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Laboratório de Anúncios com IA v6.2
 
+Curso aberto ARCKHÉ AI. 24 aulas em 8 módulos, estilo OSWork v6.2. Seis casos originais e fictícios: Lume, Vento, Senda, Pulso, Arquivo do Vento e Dobra.
 
-Curso aberto ARCKHê AI. 24 aulas em 8 mêÂ³dulos, estilo OSWork v6.2. Seis casos originais e fictêÂ­cios: Lume, Vento, Senda, Pulso, Arquivo do Vento e Dobra.
+Estimativa completa: 28–40 horas de estudo e produção, além de filas. Requer saber gerar imagens, clipes e editar, ou cursar previamente Prompting, Kling e CapCut.
 
-Estimativa completa: 28ê¢â¬â40 horas de estudo e produêÂ§êÂ£o, alêÂ©m de filas. Requer saber gerar imagens, clipes e editar, ou cursar previamente Prompting, Kling e CapCut.
+Ilustrações geradas pelo recurso nativo de imagens do Codex. A ferramenta não expõe seletor ou confirmação de uma versão chamada 2.5; não foi substituída por serviço externo. O curso fornece roteiros, referências, pedidos e faixa licenciada. Não fornece seis campanhas renderizadas nem alega execução de testes de vídeo nos serviços externos. As atividades exigem arquivos produzidos pelo aluno; pendência não equivale a conclusão.
 
-IlustraêÂ§êÂµes geradas pelo recurso nativo de imagens do Codex. A ferramenta nêÂ£o expêÂµe seletor ou confirmaêÂ§êÂ£o de uma versêÂ£o chamada 2.5; nêÂ£o foi substituêÂ­da por serviêÂ§o externo. O curso fornece roteiros, referêÂªncias, pedidos e faixa licenciada. NêÂ£o fornece seis campanhas renderizadas nem alega execuêÂ§êÂ£o de testes de vêÂ­deo nos serviêÂ§os externos. As atividades exigem arquivos produzidos pelo aluno; pendêÂªncia nêÂ£o equivale a conclusêÂ£o.
+O kit reutiliza trecho de Carefree, Kevin MacLeod, CC BY 4.0, obtido pelo ARCKHÉ AIVOX e creditado. Não publica material privado do acervo de análise.
 
-O kit reutiliza trecho de Carefree, Kevin MacLeod, CC BY 4.0, obtido pelo ARCKHêVOX e creditado. NêÂ£o publica material privado do acervo de anêÂ¡lise.
+Reconstrução: python3 montar.py. Evidências em context/.
 
-ReconstruêÂ§êÂ£o: python3 montar.py. EvidêÂªncias em context/.
+## English / Español
 
-## English / EspaêÂ±ol
+[English](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/es/)
 
-[English](https://linnoff88-dev.github.io/ êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/
+Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
-Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraêÂ§êÂµes originais compartilhadas; progresso e anotaêÂ§êÂµes separados por idioma.
-
-ApêÂ³s montar o portuguêÂªs, reaplique os catêÂ¡logos salvos:
+Após montar o português, reaplique os catálogos salvos:
 
 ```sh
 python3 scripts/i18n_local.py build .
@@ -30,21 +26,14 @@ python3 scripts/verify_i18n.py .
 node scripts/check_i18n_browser.cjs . /tmp/curso-i18n-checks
 ```
 
-Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem nêÂ£o chama modelos nem redes. MudanêÂ§as na fonte PT exigem revisar os catêÂ¡logos `i18n/`. O motor oficial `assets/curso.js` êÂ© preservado; a proteêÂ§êÂ£o de importaêÂ§êÂ£o êÂ© gerada em `assets/curso-i18n.js` e nas ediêÂ§êÂµes traduzidas.
+Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem não chama modelos nem redes. Mudanças na fonte PT exigem revisar os catálogos `i18n/`. O motor oficial `assets/curso.js` é preservado; a proteção de importação é gerada em `assets/curso-i18n.js` e nas edições traduzidas.
 
-EvidêÂªncias em `context/validacao-i18n.md`. RevisêÂµes por agentes sêÂ£o simuladas, nêÂ£o testes com alunos reais.
+Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas, não testes com alunos reais.
 
-<!-- ARCKHê-backlink:v1 -->
-## Mais no ARCKHê AI
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/298-laboratorio-de-anuncios-com-ia-6-cases-desmontados/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
-<!-- /ARCKHê-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/cursos/298-laboratorio-de-anuncios-com-ia-6-cases-desmontados/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/cursos/)
+<!-- /arckhe-backlink:v1 -->
