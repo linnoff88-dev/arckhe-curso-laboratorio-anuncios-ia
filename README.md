@@ -33,7 +33,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/cursos/298-laboratorio-de-anuncios-com-ia-6-cases-desmontados/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/)
 <!-- /arckhe-backlink:v1 -->
