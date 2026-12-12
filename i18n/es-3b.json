@@ -93,7 +93,7 @@
   "1ab5727bd799507a": "24. Entrega los seis estudios y un acabado revisado",
   "facd9dcf5dbe172b": "<a download=\"\" href=\"assets/img/aula-24.webp\">Guardar referencia didáctica</a> · <a href=\"curso.html#aula-24\">Abrir lección</a>",
   "8354482d42502dcf": "Galería didáctica · Laboratorio de Anuncios",
-  "8e8a1818c235d98a": "<span class=\"brand\"><a class=\"mark\" href=\"https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia\">ARCKHÉ AI.CLUB</a><a class=\"pro\" href=\"https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia\">PRO</a><span class=\"course\">Anuncios v6.2</span></span><a class=\"btn\" href=\"curso.html#trilha\">entrar al curso</a>",
+  "8e8a1818c235d98a": "<span class=\"brand\"><a class=\"mark\" href=\"https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/arckhe-curso-laboratorio-anuncios-ia\">ARCKHÉ AI</a><a class=\"pro\" href=\"https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/arckhe-curso-laboratorio-anuncios-ia\">PRO</a><span class=\"course\">Anuncios v6.2</span></span><a class=\"btn\" href=\"curso.html#trilha\">entrar al curso</a>",
   "3c83b068b45152bf": "Producción · v6.2 · curso gratuito",
   "5e952f61ba2c9cad": "Seis casos originales conectan guiones, referencias, movimiento, sonido y revisión.",
   "975a05bef738e6a0": "8 módulos · 24 lecciones de ~15 minutos · producción completa estimada: 28–40 horas, más las filas",
@@ -106,7 +106,7 @@
   "4b2542b5d649d771": "<a href=\"caderno.html\">Abrir los guiones, fichas y la pista de estudio</a> · <a href=\"galeria.html\">Ver las referencias didácticas de Codex</a>.",
   "d066856234b370b9": "Las imágenes explican decisiones; no son fotogramas de campañas renderizadas. El kit contiene guiones, referencias y audio. Creas los clips y anuncios durante las actividades.",
   "27e0a97bf59de26d": "Antes de empezar",
-  "43d0baa83ad79244": "Debes saber generar una imagen, guardar un clip y hacer cortes básicos en un editor. Si aún no lo has hecho, empieza con <a href=\"https://linnoff88-dev.github.io/arckhe-curso-prompting-imagem/\">Prompting de Imagen</a>, <a href=\"https://linnoff88-dev.github.io/arckhe-curso-kling-ai/\">Kling AI</a> y <a href=\"https://linnoff88-dev.github.io/arckhe-curso-capcut-ia/\">CapCut</a>. Este laboratorio reúne esas habilidades.",
+  "43d0baa83ad79244": "Debes saber generar una imagen, guardar un clip y hacer cortes básicos en un editor. Si aún no lo has hecho, empieza con <a href=\"https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/arckhe-curso-prompting-imagem/\">Prompting de Imagen</a>, <a href=\"https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/arckhe-curso-kling-ai/\">Kling AI</a> y <a href=\"https://linnoff88-dev.github.io/arckhe-curso-laboratorio-anuncios-ia/arckhe-curso-capcut-ia/\">CapCut</a>. Este laboratorio reúne esas habilidades.",
   "dbfc11aca1ae7411": "Usa una computadora, un generador de imágenes, un generador de video y un editor. Revisa los créditos, planes y funciones disponibles antes de producir. Las herramientas externas y las filas no están incluidas. La práctica de diez minutos es solo una parte; la producción completa requiere más tiempo.",
   "aa21510ee8527d36": "Los casos no prometen ventas, alcance, rendimiento del producto ni un anuncio listo en diez minutos. Identifica las demostraciones ficticias. Una etapa queda pendiente hasta que tengas el archivo requerido.",
   "6af13759e5894030": "Tu progreso queda en este navegador. Guarda una copia durante el recorrido. El curso reúne lecturas, ejemplos y actividades; no tiene videoclases grabadas.",
@@ -121,8 +121,8 @@
   "f25d07e225521222": "\n<a class=\"au\" data-aula=\"22\" href=\"curso.html#aula-22\">\n<img alt=\"\" class=\"thumb\" height=\"72\" loading=\"lazy\" src=\"assets/img/aula-22.webp\" width=\"96\"/>\n<div><span class=\"n\">Lección 22</span><h3>Elige un caso para el acabado final</h3><p class=\"meta\">15 min</p></div>\n</a>\n\n<a class=\"au\" data-aula=\"23\" href=\"curso.html#aula-23\">\n<img alt=\"\" class=\"thumb\" height=\"72\" loading=\"lazy\" src=\"assets/img/aula-23.webp\" width=\"96\"/>\n<div><span class=\"n\">Lección 23</span><h3>Corrige una falla y compara las versiones</h3><p class=\"meta\">15 min</p></div>\n</a>\n\n<a class=\"au\" data-aula=\"24\" href=\"curso.html#aula-24\">\n<img alt=\"\" class=\"thumb\" height=\"72\" loading=\"lazy\" src=\"assets/img/aula-24.webp\" width=\"96\"/>\n<div><span class=\"n\">Lección 24</span><h3>Entrega los seis estudios y un acabado revisado</h3><p class=\"meta\">15 min</p></div>\n</a>\n",
   "6664e7a56bc0efc5": "Empieza por el mensaje",
   "c63577ce869d0ab1": "abrir la primera lección →",
-  "b472c06302ba6fe8": "Laboratorio de Anuncios v6.2 · ARCKHÉ AI.CLUB PRO",
-  "eee47a24b775713f": "Laboratorio de Anuncios con IA v6.2 · ARCKHÉ AI.CLUB PRO",
+  "b472c06302ba6fe8": "Laboratorio de Anuncios v6.2 · ARCKHÉ AI PRO",
+  "eee47a24b775713f": "Laboratorio de Anuncios con IA v6.2 · ARCKHÉ AI PRO",
   "492756070a9aea0b": "Una directora y un comerciante planean un anuncio con referencias.",
   "932544fea5eb6e1f": "Seis casos originales de producción, del guion a la revisión.",
   "301a0ac117ae51a4": "LABORATORIO DE ANUNCIOS — GUIONES ORIGINALES\n",
@@ -313,5 +313,5 @@
   "73a5161c58f6ce50": "PENDIENTES REALES:\n",
   "14045da154cce8f7": "CRÉDITO\n",
   "b431511e0236d40f": "Carefree — Kevin MacLeod (incompetech.com). Licencia CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Fragmento inicial de 20 segundos, convertido a MP3. Fuente: https://incompetech.com/music/royalty-free/index.html?gt=&isrc=USUAN1400037. Obtenido por ARCKHÉ AIVOX el 25/09/2026. Si modificas el volumen o la duración, o aplicas fundidos, agrega esa información al crédito.\n",
-  "64cd2f1eb486ea98": "Imágenes: ilustraciones originales generadas con la función nativa de Codex. No representan personas, productos, lugares ni campañas reales. Diagramas y textos: autoría de ARCKHÉ AI.CLUB.\n"
+  "64cd2f1eb486ea98": "Imágenes: ilustraciones originales generadas con la función nativa de Codex. No representan personas, productos, lugares ni campañas reales. Diagramas y textos: autoría de ARCKHÉ AI.\n"
 }

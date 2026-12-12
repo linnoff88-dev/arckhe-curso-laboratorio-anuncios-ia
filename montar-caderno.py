@@ -104,7 +104,7 @@ PENDÊNCIAS REAIS:
 end=f'''<section id="musica"><h2>Faixa de estudo · 20 segundos</h2><audio controls preload="metadata" src="assets/audio/carefree-20s.mp3"></audio><p><a href="assets/audio/carefree-20s.mp3" download>Salvar a faixa</a></p><pre>{E(credit)}</pre><p><a href="https://incompetech.com/music/royalty-free/index.html?gt=&amp;isrc=USUAN1400037">Fonte da música</a> · <a href="https://creativecommons.org/licenses/by/4.0/">Licença CC BY 4.0</a></p></section><section id="processo"><h2>Ficha de processo</h2><pre>{E(process)}</pre></section><section id="final"><h2>Ficha de acabamento e índice</h2><pre>{E(final)}</pre></section><p><a href="curso.html#trilha">Voltar à trilha</a></p></main></body></html>'''
 (R/'caderno.html').write_text(head+intro+nav+''.join(parts)+end)
 (R/'assets/roteiros.txt').write_text('\n\n'.join(txt)+'\n\n'+process+'\n'+final+'\n\nCRÉDITO\n'+credit+'\n')
-(R/'assets/CREDITOS.txt').write_text(credit+'\n\nImagens: ilustrações originais geradas pelo recurso nativo do Codex. Não representam pessoas, produtos, locais ou campanhas reais. Diagramas e textos: autoria ARCKHÉ AI.CLUB.\n')
+(R/'assets/CREDITOS.txt').write_text(credit+'\n\nImagens: ilustrações originais geradas pelo recurso nativo do Codex. Não representam pessoas, produtos, locais ou campanhas reais. Diagramas e textos: autoria ARCKHÉ AI.\n')
 with zipfile.ZipFile(R/'assets/kit-laboratorio.zip','w',zipfile.ZIP_DEFLATED) as z:
  for f in ['assets/roteiros.txt','assets/CREDITOS.txt','assets/audio/carefree-20s.mp3']:z.write(R/f,f.removeprefix('assets/'))
  for c in cases:z.write(R/f'assets/img/aula-{c["image"]}.webp','referencias/'+c['slug']+'.webp')
